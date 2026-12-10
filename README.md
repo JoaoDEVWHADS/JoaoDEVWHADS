@@ -2,7 +2,7 @@
 
 **Full Stack Developer — Accessibility-first | Brazil 🇧🇷**
 
-I'm a self-taught developer from Itapetinga, BA, currently finishing my **Technical Degree in Informatics (2026)**. I build web systems, APIs, Android apps and NVDA add-ons — and I do it as a blind developer who uses a screen reader every day.
+I'm a self-taught developer from Itapetinga, BA, who completed my **Technical Degree in Informatics in 2026**. I build web systems, APIs, Android apps and NVDA add-ons — and I do it as a blind developer who uses a screen reader every day.
 
 > Accessibility isn't a feature I add at the end. It's how I use software, so it's how I build it.
 
@@ -74,8 +74,8 @@ I use a screen reader for all my study and development work. That never stopped 
 
 ## Education
 
-- **Technical Degree in Informatics** — in progress, expected 2026 — Colégio Alfredo Dutra / Colégio Itapetinga, BA
-- **Technical High School** — in progress, expected 2026 — Colégio Itapetinga, BA
+- **Technical Degree in Informatics** — Completed in 2026 — Colégio Alfredo Dutra / Colégio Itapetinga, BA
+- **Technical High School (Ensino Médio Técnico)** — Completed in 2026 (2024–2026) — Colégio Itapetinga, BA
 
 ## Let's talk?
 
