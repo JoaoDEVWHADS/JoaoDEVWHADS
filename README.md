@@ -12,6 +12,15 @@ I'm a self-taught developer from Itapetinga, BA, who completed my **Integrated T
 
 ---
 
+## Portfolio and live systems
+
+My portfolio brings together my trajectory, stack and the systems I have built and deployed:
+
+- **Portfolio:** https://joaodev-portfolio.vercel.app
+- **Lanche Express** — ordering system for a snack bar, with digital menu, cart, checkout and admin panel (Next.js, Express, Supabase): https://lanche-express-black.vercel.app
+- **Agendamento Inteligente** — scheduling system for a school environment, with bookings, resources, teachers and administrators (Node.js, Express, MongoDB): https://agendamento-inteligente-kappa.vercel.app
+- **Biblioteca Dutra** — library system with student, teacher, librarian and admin roles (React, Supabase): https://biblioteca-dutra.vercel.app
+
 ## What I do
 
 - **Full Stack Web:** complete applications, REST APIs, auth, business logic, databases and deployment
@@ -78,7 +87,7 @@ I use a screen reader for all my study and development work. That never stopped 
 
 ## Let's talk?
 
-I'm open to **Estágio, Jovem Aprendiz or CLT** in Full Stack Development, Cloud or Technical Support.
+I'm open to **Estágio, Jovem Aprendiz or CLT** in Full Stack Development or Cloud.
 
 - 📧 jjrg311@gmail.com
 - 💼 [LinkedIn](https://www.linkedin.com/in/joão-jorge-fernandes-almeida)
