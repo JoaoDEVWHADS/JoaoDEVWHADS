@@ -6,7 +6,7 @@ I'm a self-taught developer from Itapetinga, BA, who completed my **Integrated T
 
 > Accessibility isn't a feature I add at the end. It's how I use software, so it's how I build it.
 
-**Looking for:** Internship (Estágio) · Young Apprentice (Jovem Aprendiz) · Full-time CLT
+**Looking for:** Full-time CLT · Remote
 **Availability:** Immediate · Remote or on-site in Brazil
 **Contact:** jjrg311@gmail.com · [LinkedIn](https://www.linkedin.com/in/joão-jorge-fernandes-almeida)
 
@@ -82,7 +82,7 @@ I use a screen reader for all my study and development work. That never stopped 
 
 ## Let's talk?
 
-I'm open to **Estágio, Jovem Aprendiz or CLT** in Full Stack Development or Cloud.
+I'm open to **CLT (full-time, remote)** roles in AI agents, automation, AI-assisted development, QA/testing, technical implementation and systems development.
 
 - 📧 jjrg311@gmail.com
 - 💼 [LinkedIn](https://www.linkedin.com/in/joão-jorge-fernandes-almeida)
